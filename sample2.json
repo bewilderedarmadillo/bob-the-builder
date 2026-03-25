@@ -1,0 +1,27 @@
+[
+  {
+    "order_id": 1001,
+    "location": "Downtown",
+    "drink": "Latte"
+  },
+  {
+    "order_id": 1002,
+    "location": "Uptown",
+    "drink": "Cappuccino"
+  },
+  {
+    "order_id": 1003,
+    "location": "Downtown",
+    "drink": "Cold Brew"
+  },
+  {
+    "order_id": 1004,
+    "location": "Uptown",
+    "drink": "Latte"
+  },
+  {
+    "order_id": 1005,
+    "location": "Downtown",
+    "drink": "Americano"
+  }
+]
